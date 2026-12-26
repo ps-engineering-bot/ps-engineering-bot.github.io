@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PS Engineering Bot：给小型工程公司用的 Telegram 机器人，管发票、收款、打卡与工资。">
+<title>PS Engineering Bot</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="index.html">PS Engineering Bot</a>
+  <nav aria-label="Language 语言"><a href="#zh">中文</a><a href="#en" lang="en">English</a><a href="privacy.html">隐私 Privacy</a></nav>
+</header>
+<main>
+<section id="zh">
+  <h1>工程公司的文书，在 Telegram 里做完</h1>
+  <p class="lead">PS Engineering Bot 是给小型工程与电工公司用的 Telegram 机器人。老板、文员和工人各自用自己的 Telegram，不用另外装软件。</p>
+
+  <h2>它能做什么</h2>
+  <ul>
+    <li><strong>发票与收款：</strong>开单、产生 PDF、记录收了多少、还差多少。</li>
+    <li><strong>打卡：</strong>工人发位置上下班，老板审批。</li>
+    <li><strong>工资：</strong>按打卡、加班和借粮算工资，产生工资条和月报。</li>
+    <li><strong>备份：</strong>老板可以把公司资料备份到自己的 Google Drive。</li>
+  </ul>
+
+  <h2>谁可以用</h2>
+  <p>已经开通授权的公司，以及老板邀请的文员和工人。</p>
+
+  <h2>为什么要连接 Google Drive</h2>
+  <p>连接是自愿的，由公司老板决定。连接之后，机器人会在老板自己的 Drive 里：</p>
+  <ul>
+    <li>每天存一份公司资料的备份，换电脑或资料丢失时可以恢复；</li>
+    <li>从 1.7.0 版起，另外更新一份资料表，并存放发票 PDF。</li>
+  </ul>
+  <p>机器人只用 <code>drive.file</code> 权限，只能碰它自己建立的文件，看不到 Drive 里的其他文件。不连接也能照常开单、打卡和算工资。</p>
+  <p>详细说明见<a href="privacy.html#zh">隐私说明</a>。</p>
+
+  <h2>联系我们</h2>
+  <p><a class="button" href="https://t.me/tron_fengye668">Telegram 客服 @tron_fengye668</a></p>
+</section>
+
+<section id="en" lang="en">
+  <h1>Paperwork for engineering firms, done in Telegram</h1>
+  <p class="lead">PS Engineering Bot is a Telegram bot for small engineering and electrical companies. The boss, clerks and workers each use their own Telegram account. There is no extra app to install.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li><strong>Invoices and payments:</strong> create invoices, produce PDFs, and track what has been paid and what is outstanding.</li>
+    <li><strong>Attendance:</strong> workers send their location to clock in and out, and the boss approves.</li>
+    <li><strong>Payroll:</strong> work out wages from attendance, overtime and advances, and produce payslips and monthly reports.</li>
+    <li><strong>Backup:</strong> the boss can back up company records to their own Google Drive.</li>
+  </ul>
+
+  <h2>Who can use it</h2>
+  <p>Companies with an active licence, and the clerks and workers invited by the boss.</p>
+
+  <h2>Why it connects to Google Drive</h2>
+  <p>Connecting is optional and is the boss's decision. Once connected, the bot uses the boss's own Drive to:</p>
+  <ul>
+    <li>save a daily backup of company records, so they can be restored after a computer change or data loss;</li>
+    <li>from version 1.7.0, also update a spreadsheet of records and store invoice PDFs.</li>
+  </ul>
+  <p>The bot uses only the <code>drive.file</code> permission. It can work only with files it created and cannot see anything else in the Drive. Invoicing, attendance and payroll all work without connecting.</p>
+  <p>See the <a href="privacy.html#en">Privacy Policy</a> for details.</p>
+
+  <h2>Contact</h2>
+  <p><a class="button" href="https://t.me/tron_fengye668">Telegram support @tron_fengye668</a></p>
+</section>
+</main>
+<footer>PS Engineering Bot · <a href="privacy.html">隐私说明 Privacy Policy</a></footer>
+</body>
+</html>
